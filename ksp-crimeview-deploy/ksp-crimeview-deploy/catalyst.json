@@ -1,0 +1,12 @@
+{
+  "source": "client",
+  "type": "web-client",
+  "project": {
+    "name": "ksp-crimeview",
+    "description": "AI-Driven Crime Analytics & Visualization Platform - KSP Datathon 2026"
+  },
+  "client": {
+    "source": "client",
+    "url": "app"
+  }
+}
